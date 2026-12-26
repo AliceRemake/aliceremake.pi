@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/agent/
+/agent/*
+!/agent/AGENTS.md
+!/agent/settings.json
+!/agent/keybindings.json
+!/agent/models.example.json
+!/agent/extensions/
+/agent/extensions/*
+!/agent/extensions/sound.ts
