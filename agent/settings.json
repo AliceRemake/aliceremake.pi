@@ -6,6 +6,7 @@
     "npm:pi-subagents",
     "npm:pi-background-tasks",
     "npm:@narumitw/pi-plan-mode@0.68.0",
-    "npm:pi-lsp-extension@1.4.0"
+    "npm:pi-lsp-extension@1.4.0",
+    "npm:pi-web-access"
   ]
 }
